@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://combo-tool.moltora.com/"><strong>Get Combo Tool</strong></a>
+  <a href="https://combo-tool.hoilroi.top/"><strong>Get Combo Tool</strong></a>
 </p>
 
 # Combo Tool Tool Setup Notes
@@ -11,7 +11,7 @@ Use it for planning, before/after comparisons, and short summaries instead of gu
 The main page is here:
 
 <p align="center">
-  <a href="https://combo-tool.moltora.com/"><strong>Get Combo Tool</strong></a>
+  <a href="https://combo-tool.hoilroi.top/"><strong>Get Combo Tool</strong></a>
 </p>
 
 ## What you can use it for
