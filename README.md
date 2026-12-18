@@ -4,33 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://combo-tool.hoilroi.top/)** |
+| **Direct link** | **[Link](https://gpftwkyegxj.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://combo-tool.hoilroi.top/)** in your browser
+1. Open **[Link](https://gpftwkyegxj.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center">
-  <a href="https://combo-tool.hoilroi.top/"><strong>Get Combo Tool</strong></a>
-</p>
-
-# Combo Tool Tool Setup Notes
-
-A clean landing repository for **Combo Tool** setup notes, install checklists, and session logs on Windows.
-
-Use it for planning, before/after comparisons, and short summaries instead of guessing. The useful part is having a baseline you can revisit.
-
-The main page is here:
-
-<p align="center">
-  <a href="https://combo-tool.hoilroi.top/"><strong>Get Combo Tool</strong></a>
-</p>
 
 ## What you can use it for
 
